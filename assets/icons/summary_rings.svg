@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Rings">
+<circle id="Ring 1" cx="120" cy="120" r="120" fill="white" fill-opacity="0.08"/>
+<circle id="Ring 2" cx="120" cy="120" r="96" fill="white" fill-opacity="0.12"/>
+<circle id="Ring 3" cx="120" cy="120" r="72" fill="#9C87D1" fill-opacity="0.55"/>
+<circle id="Ring 4" cx="120" cy="120" r="48" fill="#B4A3DD" fill-opacity="0.8"/>
+<circle id="Ring 5" cx="120" cy="120" r="24" fill="#EEE8F8"/>
+</g>
+</svg>

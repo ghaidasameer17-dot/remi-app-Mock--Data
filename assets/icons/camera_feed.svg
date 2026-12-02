@@ -1,0 +1,154 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="232" height="174" viewBox="0 0 232 174" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Camera feed" clip-path="url(#clip0_0_14)">
+<g id="Face mesh">
+<path id="Vector" d="M81.49 66.2167L89.6958 65.3589M89.6958 65.3589L100.499 64.2297M89.6958 65.3589L88.9333 65.25M89.6958 65.3589L101.546 67.0518M100.499 64.2297L109.233 63.3167M100.499 64.2297L99.0833 60.4167M100.499 64.2297L101.546 67.0518M150.51 66.2167L143.067 65.25M101.546 67.0518L116 69.1167M101.546 67.0518L103.377 71.9855M116 69.1167L122.767 63.3167M116 69.1167L103.377 71.9855M116 69.1167L128.623 71.9855M108.267 90.3833L116 85.0667L123.733 90.3833M108.267 90.3833L101.5 103.917L91.5977 103.674M108.267 90.3833L87.306 95.6471M123.733 90.3833L130.5 103.917L140.402 103.674M123.733 90.3833L144.694 95.6471M84.1169 86.4887L104.779 75.761M104.779 75.761L108.267 73.95M104.779 75.761L103.377 71.9855M104.779 75.761L104.883 76.0429M147.883 86.4887L127.221 75.761M127.221 75.761L123.733 73.95M127.221 75.761L128.623 71.9855M127.221 75.761L127.117 76.0429M116 119.19V109.717M94.7333 73.95L103.377 71.9855M137.267 73.95L128.623 71.9855M128.623 71.9855L132.917 60.4167" stroke-width="0.6" stroke="#C9BBEA" stroke-opacity="0.2"/>
+<path id="Vector_2" d="M81.49 66.2167L82.1531 76.5513L84.1169 86.4887L87.306 95.6471L91.5977 103.674L96.8273 110.262L102.794 115.158L109.267 118.172L116 119.19L122.733 118.172L129.206 115.158L135.173 110.262L140.402 103.674L144.694 95.6471L147.883 86.4887L149.847 76.5513L150.51 66.2167M109.233 63.3167L104.158 61.0659L99.0833 60.4167L94.0083 62.0325L88.9333 65.25M122.767 63.3167L127.842 61.0659L132.917 60.4167L137.992 62.0325L143.067 65.25M116 69.1167V74.4333V79.75V85.0667M108.267 90.3833H112.133L116 91.8333L119.867 90.3833H123.733M108.267 73.95L104.883 76.0429H98.1167L94.7333 73.95L98.1167 71.8571H104.883L108.267 73.95ZM137.267 73.95L133.883 76.0429H127.117L123.733 73.95L127.117 71.8571H133.883L137.267 73.95ZM101.5 103.917L103.443 101.983L108.75 100.568L116 100.05L123.25 100.568L128.557 101.983L130.5 103.917L128.557 106.817L123.25 108.94L116 109.717L108.75 108.94L103.443 106.817L101.5 103.917ZM106.817 103.917L109.506 102.55L116 101.983L122.494 102.55L125.183 103.917L122.494 105.284L116 105.85L109.506 105.284L106.817 103.917Z" stroke-width="0.7" stroke="#C9BBEA" stroke-opacity="0.45"/>
+</g>
+<g id="Landmarks (68)">
+<circle id="Ellipse" cx="81.49" cy="66.2167" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_2" cx="81.49" cy="66.2167" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_3" cx="82.1531" cy="76.5512" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_4" cx="82.1531" cy="76.5513" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_5" cx="84.117" cy="86.4887" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_6" cx="84.1169" cy="86.4887" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_7" cx="87.3059" cy="95.6471" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_8" cx="87.306" cy="95.6471" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_9" cx="91.5978" cy="103.674" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_10" cx="91.5978" cy="103.674" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_11" cx="96.8273" cy="110.262" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_12" cx="96.8273" cy="110.262" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_13" cx="102.794" cy="115.158" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_14" cx="102.794" cy="115.158" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_15" cx="109.267" cy="118.172" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_16" cx="109.267" cy="118.172" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_17" cx="116" cy="119.19" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_18" cx="116" cy="119.19" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_19" cx="122.733" cy="118.172" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_20" cx="122.733" cy="118.172" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_21" cx="129.206" cy="115.158" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_22" cx="129.206" cy="115.158" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_23" cx="135.173" cy="110.262" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_24" cx="135.173" cy="110.262" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_25" cx="140.402" cy="103.674" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_26" cx="140.402" cy="103.674" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_27" cx="144.694" cy="95.6471" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_28" cx="144.694" cy="95.6471" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_29" cx="147.883" cy="86.4887" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_30" cx="147.883" cy="86.4887" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_31" cx="149.847" cy="76.5512" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_32" cx="149.847" cy="76.5513" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_33" cx="150.51" cy="66.2167" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_34" cx="150.51" cy="66.2167" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_35" cx="109.233" cy="63.3167" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_36" cx="109.233" cy="63.3167" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_37" cx="104.158" cy="61.0659" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_38" cx="104.158" cy="61.0659" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_39" cx="99.0833" cy="60.4167" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_40" cx="99.0834" cy="60.4167" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_41" cx="94.0083" cy="62.0325" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_42" cx="94.0083" cy="62.0325" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_43" cx="88.9334" cy="65.25" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_44" cx="88.9333" cy="65.25" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_45" cx="122.767" cy="63.3167" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_46" cx="122.767" cy="63.3167" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_47" cx="127.842" cy="61.0659" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_48" cx="127.842" cy="61.0659" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_49" cx="132.917" cy="60.4167" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_50" cx="132.917" cy="60.4167" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_51" cx="137.992" cy="62.0325" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_52" cx="137.992" cy="62.0325" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_53" cx="143.067" cy="65.25" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_54" cx="143.067" cy="65.25" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_55" cx="116" cy="69.1167" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_56" cx="116" cy="69.1167" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_57" cx="116" cy="74.4333" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_58" cx="116" cy="74.4333" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_59" cx="116" cy="79.75" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_60" cx="116" cy="79.75" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_61" cx="116" cy="85.0667" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_62" cx="116" cy="85.0667" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_63" cx="108.267" cy="90.3833" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_64" cx="108.267" cy="90.3833" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_65" cx="112.133" cy="90.3833" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_66" cx="112.133" cy="90.3833" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_67" cx="116" cy="91.8333" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_68" cx="116" cy="91.8333" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_69" cx="119.867" cy="90.3833" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_70" cx="119.867" cy="90.3833" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_71" cx="123.733" cy="90.3833" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_72" cx="123.733" cy="90.3833" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_73" cx="108.267" cy="73.95" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_74" cx="108.267" cy="73.95" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_75" cx="104.883" cy="76.0429" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_76" cx="104.883" cy="76.0429" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_77" cx="98.1167" cy="76.0429" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_78" cx="98.1167" cy="76.0429" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_79" cx="94.7333" cy="73.95" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_80" cx="94.7333" cy="73.95" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_81" cx="98.1167" cy="71.8571" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_82" cx="98.1167" cy="71.8571" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_83" cx="104.883" cy="71.8571" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_84" cx="104.883" cy="71.8571" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_85" cx="137.267" cy="73.95" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_86" cx="137.267" cy="73.95" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_87" cx="133.883" cy="76.0429" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_88" cx="133.883" cy="76.0429" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_89" cx="127.117" cy="76.0429" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_90" cx="127.117" cy="76.0429" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_91" cx="123.733" cy="73.95" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_92" cx="123.733" cy="73.95" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_93" cx="127.117" cy="71.8571" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_94" cx="127.117" cy="71.8571" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_95" cx="133.883" cy="71.8571" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_96" cx="133.883" cy="71.8571" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_97" cx="101.5" cy="103.917" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_98" cx="101.5" cy="103.917" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_99" cx="103.443" cy="101.983" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_100" cx="103.443" cy="101.983" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_101" cx="108.75" cy="100.568" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_102" cx="108.75" cy="100.568" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_103" cx="116" cy="100.05" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_104" cx="116" cy="100.05" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_105" cx="123.25" cy="100.568" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_106" cx="123.25" cy="100.568" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_107" cx="128.557" cy="101.983" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_108" cx="128.557" cy="101.983" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_109" cx="130.5" cy="103.917" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_110" cx="130.5" cy="103.917" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_111" cx="128.557" cy="106.817" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_112" cx="128.557" cy="106.817" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_113" cx="123.25" cy="108.94" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_114" cx="123.25" cy="108.94" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_115" cx="116" cy="109.717" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_116" cx="116" cy="109.717" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_117" cx="108.75" cy="108.94" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_118" cx="108.75" cy="108.94" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_119" cx="103.443" cy="106.817" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_120" cx="103.443" cy="106.817" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_121" cx="106.817" cy="103.917" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_122" cx="106.817" cy="103.917" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_123" cx="109.506" cy="102.55" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_124" cx="109.506" cy="102.55" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_125" cx="116" cy="101.983" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_126" cx="116" cy="101.983" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_127" cx="122.494" cy="102.55" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_128" cx="122.494" cy="102.55" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_129" cx="125.183" cy="103.917" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_130" cx="125.183" cy="103.917" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_131" cx="122.494" cy="105.284" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_132" cx="122.494" cy="105.284" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_133" cx="116" cy="105.85" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_134" cx="116" cy="105.85" r="1" fill="#F4F0FB"/>
+<circle id="Ellipse_135" cx="109.506" cy="105.284" r="2.1" fill="#9C87D1" fill-opacity="0.5"/>
+<circle id="Ellipse_136" cx="109.506" cy="105.284" r="1" fill="#F4F0FB"/>
+</g>
+<g id="Face box">
+<path id="Vector_3" d="M69.6 34.7167V22.7167H81.6M150.4 22.7167H162.4V34.7167M69.6 118.017V130.017H81.6M150.4 130.017H162.4V118.017" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#9C87D1"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_14">
+<rect width="232" height="174" fill="white"/>
+</clipPath>
+</defs>
+</svg>

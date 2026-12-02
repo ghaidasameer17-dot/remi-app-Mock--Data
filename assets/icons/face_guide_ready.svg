@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="300" height="380" viewBox="0 0 300 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_0_6" fill="white">
+<path d="M300 190C300 294.934 232.843 380 150 380C67.1573 380 0 294.934 0 190C0 85.0659 67.1573 0 150 0C232.843 0 300 85.0659 300 190Z"/>
+</mask>
+<ellipse id="Face guide" cx="150" cy="190" rx="150" ry="190" stroke-width="6" stroke="#9C87D1" stroke-opacity="0.9" mask="url(#stroke0_0_6)"/>
+</svg>
